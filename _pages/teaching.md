@@ -19,7 +19,9 @@ nav_order: 2
         {% for experience in year.items %}
           <li class="teaching-card">
             <h3>{{ experience.title | escape }}</h3>
-            <p class="teaching-meta">{{ experience.program | escape }} · {{ experience.term | escape }} {{ experience.year }}</p>
+            <p class="teaching-meta">
+              {{ experience.institution | escape }} · {{ experience.program | escape }} · {{ experience.term | escape }} {{ experience.year }}
+            </p>
             {% if experience.description %}<p class="teaching-description">{{ experience.description | escape }}</p>{% endif %}
           </li>
         {% endfor %}
